@@ -1,20 +1,20 @@
 class Contextspy < Formula
   desc "LLM proxy that analyses token usage in context windows"
   homepage "https://github.com/RimantasZ/contextspy"
-  version "0.7.1"
+  version "0.7.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/RimantasZ/contextspy/releases/download/v#{version}/contextspy-macos-arm64.tar.gz"
-      sha256 "66503b6173749ed7f9ca8a1ad32fdf4ac0cd519186d84660435ec1e300487738"
+      sha256 "181dae99873abb4731aff46598c665fa371a31e7b64b194368ce8b41bb4bd605"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/RimantasZ/contextspy/releases/download/v#{version}/contextspy-linux-x86_64.tar.gz"
-      sha256 "593db9434689c5e7bc3889b61d988c87818e41808c7a93b61a4690cdc004ca33"
+      sha256 "120c09382e93081c5a8018af1070b99d3091de382cdd89b3519eea6a01c13568"
     end
   end
 
